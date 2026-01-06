@@ -4,7 +4,7 @@
         .{{ .class_name }}:active,
         .{{ .class_name }}.focus {
             {{- if eq .element "border" -}}
-            border: 2px solid {{ .color_name }};
+            border: 1px solid {{ .color_name }};
             {{- end -}}
             {{- if eq .element "background-color" -}}
             background-color: {{ .color_name }};

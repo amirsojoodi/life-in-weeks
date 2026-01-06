@@ -87,7 +87,7 @@ a:hover {
 }
 
 .life-in-weeks {
-    border-radius: 5px;
+    border-radius: 3px;
     margin: 0 20% 40% 20%;
     .future-date {
         background-color: var(--future-bg-color) !important;
@@ -98,7 +98,7 @@ a:hover {
         height: 2em;
         max-height: 2em;
         padding: 2px 5px;
-        margin: 2px 1px;
+        margin: 2px 2px;
     }
     .btn {
         --bs-btn-color: var(--text-color);

@@ -13,7 +13,7 @@
     <link href="{{ .Site.BaseURL }}css/bootstrap.min.css" rel="stylesheet" />
     <script src="{{ .Site.BaseURL }}js/bootstrap.bundle.min.js"></script>
 
-    {{ $style := resources.Get "sass/main.scss" | css.Sass | resources.Minify |
+    {{ $style := resources.Get "sass/main.scss" | toCSS | resources.Minify |
     resources.Fingerprint }}
     <link rel="stylesheet" href="{{ $style.Permalink }}" />
 

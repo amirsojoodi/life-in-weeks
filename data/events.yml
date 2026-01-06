@@ -47,7 +47,7 @@
     - headline: "📚 Pre-University"
       description: "Started pre-university with the same group of friends. I'm still in touch with some of them."
       based: "Tehran"
-      doing: "Pre-University"
+      doing: "High school"
       association: "Jalal Al-e-Ahmad High School"
 
 "2007-05-01":
@@ -98,21 +98,73 @@
       doing: "PhD"
       association: "Queen's University"
 
-# "1992-09-20":
-#     - headline: "🪪 Drivers license"
-#       description: "The day I passed my drivers test, my parents looked stricken."
-
-# "2001-12-01":
-#     - headline: "👩‍💻 First blog"
-#       description: "Making a personal blog combined my love of writing and webdev in a magical way that set me on fire. I published and tinkered and redesigned obsessively. At first I used Blogger. Later, I built my own custom blogging system. Got to be part of the rich, awesome early-days NYC blogging scene and meet some of the greats who I'd go on to work with later."
-
-# "2001-12-16":
-#     - headline: "📸 First digital camera"
-#       description: "It was a Canon Powershot Digital Elph, maybe 3MP. I photographed everything all the time."
-
 "2020-03-15":
     - headline: "🦠 Covid-19"
       description: "We were adapting to the new country, new university, and new life when the pandemic hit. Everything changed, and we had to stay at home for a long time."
+      based: "Kingston"
+      doing: "PhD"
+      association: "Queen's University"
+
+"2021-06-01":
+    - headline: "🎙️ Joined IV@Q Podcast"
+      description: "Joined International Voices at Queen's (IV@Q) podcast as the host! An amazing experience!"
+      based: "Kingston"
+      doing: "PhD"
+      association: "International Voices at Queen's (IV@Q) Podcast"
+# 2022-06: Started internship at Microsoft Research (MSR)
+
+"2022-06-01":
+    - headline: "💼 Summer Internship at Microsoft Research"
+      description: "Started my internship as a Research Software Engineer at Microsoft Research (MSR)"
+      based: "Kingston"
+      doing: "PhD"
+      association: "Microsoft Research (MSR)"
+
+"2022-09-01":
+    - headline: " 💼 Joined Distributive"
+      description: "Started working as a GPU Software Engineer at Distributive Co., part-time. Wonderful experience with amazing people!"
+      based: "Kingston"
+      doing: "PhD"
+      association: "Distributive Co."
+
+"2023-11-01":
+    - headline: "💼 Joined R.E. Grant Consultants"
+      description: "Started working as a part-time CUDA Developer at R.E. Grant Consultants. A great project!"
+      based: "Kingston"
+      doing: "PhD"
+      association: "R.E. Grant Consultants"
+
+"2024-03-03":
+    - headline: "🏆 Best Paper Award at ExHET 2024"
+      description: "Our research paper won the Best Paper Award at ExHET 2024 in Edinburgh! First time I could travel because of studies."
+      based: "Kingston"
+      doing: "PhD"
+      association: "Queen's University"
+
+"2024-08-31":
+    - headline: "👋 Last day at Distributive"
+      description: "Finished my part-time work at Distributive Co. It was an amazing experience, and I learned a lot! I'm gonna miss working with the team there, especially our lunch puzzles."
+      based: "Kingston"
+      doing: "PhD"
+      association: "Distributive Co."
+
+"2025-04-01":
+    - headline: "👋 Last day at R.E. Grant Consultants"
+      description: "Finished my part-time work at R.E. Grant Consultants. It was a great experience working on GPU development!"
+      based: "Kingston"
+      doing: "PhD"
+      association: "R.E. Grant Consultants"
+
+"2025-06-03":
+    - headline: "🛫 Conference in Italy!"
+      description: "Presented our research work at the AsHES workshop in IPDPS 2025. It was held in Milan, Italy. What a trip!!"
+      based: "Kingston"
+      doing: "PhD"
+      association: "Queen's University"
+
+"2026-01-30":
+    - headline: "🎓 Graduated PhD. Finally!"
+      description: "Graduated with a PhD in Computer Engineering from Queen's University. What an amazing journey it has been!"
       based: "Kingston"
       doing: "PhD"
       association: "Queen's University"

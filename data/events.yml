@@ -162,12 +162,19 @@
       doing: "PhD"
       association: "Queen's University"
 
-"2026-01-30":
-    - headline: "🎓 Graduated PhD. Finally!"
-      description: "Graduated with a PhD in Computer Engineering from Queen's University. What an amazing journey it has been!"
+"2026-01-13":
+    - headline: "🎓 Defended my PhD!"
+      description: "Successfully defended my PhD thesis in Computer Engineering at Queen's University. What an amazing journey it has been!"
       based: "Kingston"
       doing: "PhD"
       association: "Queen's University"
+
+"2026-01-26":
+    - headline: "💼 Joined AMD"
+      description: "Started a new chapter at AMD. Excited for what comes next!"
+      based: "Kingston"
+      doing: "Working"
+      association: "AMD"
 
 "2070-08-06":
     - headline: "☠️ Life expectancy"

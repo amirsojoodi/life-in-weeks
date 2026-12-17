@@ -3,7 +3,10 @@
 ## Notes by Amir
 
 You don't need to serve this page.
-Just run `build.sh` locally to generate the files and copy them to homepage directory. (`amirsojoodi.github.io/weeks/`)
+The homepage repo (`amirsojoodi.github.io`) builds it with Hugo in GitHub Actions on every push, so nothing generated is committed there.
+After changing `data/events.yml`, push this repo, then re-run the "Deploy site" workflow in the homepage repo (Actions tab -> Run workflow).
+
+To preview inside the homepage locally, run `build.sh`: it writes the page to `../amirsojoodi.github.io/weeks/` (git-ignored).
 
 This is an interactive map of my life, where each week I've been alive is a little box. The box's border color represents where I was living, the fill color what I was doing. Tap a box to see what I was doing where that week.
 
